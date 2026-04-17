@@ -1,14 +1,4 @@
-# 🍺 Dammann JGA – Was soll Dammann als Nächstes tun?
 
-Eine Progressive Web App (PWA) für den Junggesellenabschied.
-
-## 🚀 Deployment auf GitHub Pages
-
-1. Neues Repository auf GitHub erstellen (z.B. `dammann-jga`)
-2. Alle Dateien in das Repository hochladen
-3. In den Repository-Einstellungen: **Settings → Pages → Source: Deploy from branch → main → / (root)**
-4. Nach ca. 1 Minute ist die App erreichbar unter:  
-   `https://DEIN-USERNAME.github.io/dammann-jga/`
 
 ## 📱 Als App installieren
 
